@@ -1,0 +1,43 @@
+{
+  "python.defaultInterpreterPath": "${env:LOCALAPPDATA}/Python/pythoncore-3.14-64/python.exe",
+  "python.testing.unittestEnabled": true,
+  "python.testing.pytestEnabled": false,
+  "python.testing.unittestArgs": [
+    "-v",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py"
+  ],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "**/*.pyo": true,
+    ".vscode": true,
+    ".gitignore": true,
+    "data": true,
+    "tests": true,
+    "README.md": true
+  },
+  "editor.fontSize": 14,
+  "editor.minimap.enabled": false,
+  "editor.stickyScroll.enabled": false,
+  "editor.wordWrap": "on",
+  "editor.rulers": [
+    100
+  ],
+  "workbench.editor.enablePreview": false,
+  "window.title": "SmartStay | K2703191 | ${activeEditorShort}",
+  "python-envs.defaultEnvManager": "ms-python.python:system",
+  "search.exclude": {
+    "**/__pycache__": true,
+    "data": true,
+    "tests": true
+  },
+  "explorer.compactFolders": false,
+  "explorer.sortOrder": "type",
+  "files.associations": {
+    "*.pyw": "python"
+  },
+  "workbench.startupEditor": "none"
+}

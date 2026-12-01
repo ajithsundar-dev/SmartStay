@@ -1,0 +1,1 @@
+"""SmartStay hotel booking system."""

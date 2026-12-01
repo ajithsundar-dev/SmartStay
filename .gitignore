@@ -1,0 +1,21 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated hotel records, account credentials and local exports
+data/*
+!data/.gitkeep
+Invoice_*.html
+Invoice_*.txt
+*.tmp
+*.log
+
+# Local secrets and operating-system files
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+~$*
